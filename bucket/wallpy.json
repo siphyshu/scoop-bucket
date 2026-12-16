@@ -1,0 +1,24 @@
+{
+    "version": "3.0.1",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/siphyshu/wallpy/releases/download/v3.0.1/wallpy_3.0.1_windows_amd64.zip",
+            "bin": [
+                "wallpy.exe",
+                "wallpyw.exe"
+            ],
+            "hash": "0b2434189e98b69b150fb9eabcba9a204eb8a3aa319651b1471026a06c308764"
+        },
+        "arm64": {
+            "url": "https://github.com/siphyshu/wallpy/releases/download/v3.0.1/wallpy_3.0.1_windows_arm64.zip",
+            "bin": [
+                "wallpyw.exe",
+                "wallpy.exe"
+            ],
+            "hash": "917196e3555b960f37f65ed50dba73f6e7789b0426cc172ac3dc3a9f5dfc48a7"
+        }
+    },
+    "homepage": "https://wallpy.siphyshu.me",
+    "license": "MIT",
+    "description": "Dynamic wallpapers for your desktop."
+}
